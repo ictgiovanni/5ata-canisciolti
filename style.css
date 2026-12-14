@@ -82,18 +82,13 @@ footer a{color:var(--bianco)}
   header img.logo{max-width:220px;order:-1}
 
 
-} /* chiusura della media query */
-
-/* AVATAR DELLA SQUADRA */
-.avatar {
+} .avatar {
     width: 110px;
     height: 110px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: top;
-    margin: 0 auto 12px;
+    object-position: center;
     display: block;
+    margin: 0 auto 12px;
 }
 
-
-}
